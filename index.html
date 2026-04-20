@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeTime - Premium Watches Collection</title>
+    <meta name="description" content="Discover premium watches from world's top brands. Luxury timepieces delivered to your doorstep.">
+    
+    <!-- Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919999999999?text=Hi,%20I%20need%20help%20with%20watches" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>LuxeTime</h1>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="products.html">Collections</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-icons">
+                    <button class="search-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="hero-title">
+                <span class="subtitle">Timeless Elegance</span>
+                Crafted to Perfection
+            </h1>
+            <p class="hero-description">
+                Discover the finest collection of luxury watches from world-renowned brands
+            </p>
+            <div class="hero-buttons">
+                <a href="products.html" class="btn btn-primary">
+                    Explore Collection
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#featured" class="btn btn-outline">
+                    View Featured
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories" id="featured">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Explore by Category</h2>
+                <p class="section-subtitle">Find your perfect timepiece</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&h=600&fit=crop" alt="Luxury Watches" loading="lazy">
+                        <div class="category-overlay">
+                            <a href="products.html?category=luxury" class="category-link">
+                                Explore Now
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="category-name">Luxury Collection</h3>
+                    <p class="category-count">45+ Watches</p>
+                </div>
+                
+                <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&h=600&fit=crop" alt="Sports Watches" loading="lazy">
+                        <div class="category-overlay">
+                            <a href="products.html?category=sports" class="category-link">
+                                Explore Now
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="category-name">Sports & Dive</h3>
+                    <p class="category-count">32+ Watches</p>
+                </div>
+                
+                <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&h=600&fit=crop" alt="Smart Watches" loading="lazy">
+                        <div class="category-overlay">
+                            <a href="products.html?category=smart" class="category-link">
+                                Explore Now
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="category-name">Smart Watches</h3>
+                    <p class="category-count">28+ Watches</p>
+                </div>
+                
+                <div class="category-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=600&h=600&fit=crop" alt="Classic Watches" loading="lazy">
+                        <div class="category-overlay">
+                            <a href="products.html?category=classic" class="category-link">
+                                Explore Now
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="category-name">Classic Elegance</h3>
+                    <p class="category-count">38+ Watches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Timepieces</h2>
+                <p class="section-subtitle">Handpicked selections from our collection</p>
+            </div>
+            
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            
+            <div class="text-center" data-aos="fade-up">
+                <a href="products.html" class="btn btn-primary">
+                    View All Collection
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands" id="brands">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Premium Brands</h2>
+                <p class="section-subtitle">Authorized dealer of world's finest watchmakers</p>
+            </div>
+            
+            <div class="brands-grid">
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="100">
+                    <h3>Rolex</h3>
+                </div>
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="200">
+                    <h3>Omega</h3>
+                </div>
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Tag Heuer</h3>
+                </div>
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="400">
+                    <h3>Seiko</h3>
+                </div>
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="500">
+                    <h3>Casio</h3>
+                </div>
+                <div class="brand-item" data-aos="zoom-in" data-aos-delay="600">
+                    <h3>Citizen</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Authentic</h3>
+                    <p>All watches are guaranteed authentic with official warranty</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and secure delivery to your doorstep</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Expert assistance available anytime via WhatsApp</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>7-day return policy for your peace of mind</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1565440962783-f87efdea99fd?w=800&h=1000&fit=crop" alt="About Us" loading="lazy">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h2 class="section-title">Crafting Time Since 2010</h2>
+                    <p>We are passionate about luxury timepieces and committed to bringing you the finest collection of watches from renowned brands worldwide.</p>
+                    <p>With over a decade of experience, we've built trust with thousands of satisfied customers who appreciate quality, authenticity, and exceptional service.</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Authorized dealer</li>
+                        <li><i class="fas fa-check"></i> Expert guidance</li>
+                        <li><i class="fas fa-check"></i> Competitive pricing</li>
+                        <li><i class="fas fa-check"></i> After-sales service</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We're here to help you find your perfect timepiece</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+91 99999 99999</p>
+                    <a href="https://wa.me/919999999999" class="contact-link">Chat Now</a>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@luxetime.com</p>
+                    <a href="mailto:info@luxetime.com" class="contact-link">Send Email</a>
+                </div>
+                
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>Mumbai, Maharashtra</p>
+                    <a href="#" class="contact-link">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LuxeTime</h3>
+                    <p>Your trusted destination for premium timepieces. Discover luxury, embrace elegance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Collections</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 99999 99999</li>
+                        <li><i class="fas fa-envelope"></i> info@luxetime.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeTime. All Rights Reserved. | Designed with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Featured Products (Sample Data)
+        const featuredProducts = [
+            {
+                id: 1,
+                name: "Rolex Submariner Date",
+                brand: "Rolex",
+                price: 850000,
+                image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500&h=500&fit=crop",
+                sku: "ROL-SUB-001"
+            },
+            {
+                id: 2,
+                name: "Omega Seamaster Professional",
+                brand: "Omega",
+                price: 425000,
+                image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500&h=500&fit=crop",
+                sku: "OMG-SEA-002"
+            },
+            {
+                id: 3,
+                name: "Tag Heuer Carrera Calibre",
+                brand: "Tag Heuer",
+                price: 325000,
+                image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500&h=500&fit=crop",
+                sku: "TAG-CAR-003"
+            },
+            {
+                id: 4,
+                name: "Seiko Presage Automatic",
+                brand: "Seiko",
+                price: 45000,
+                image: "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=500&h=500&fit=crop",
+                sku: "SEI-PRE-004"
+            }
+        ];
+
+        function displayFeaturedProducts() {
+            const container = document.getElementById('featuredProducts');
+            container.innerHTML = featuredProducts.map(product => `
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}" loading="lazy">
+                        <div class="product-badge">Featured</div>
+                        <div class="product-overlay">
+                            <a href="product-detail.html?id=${product.id}" class="btn btn-white btn-sm">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-brand">${product.brand}</p>
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-price">₹${product.price.toLocaleString('en-IN')}</p>
+                        <button onclick="buyViaWhatsApp('${product.name}', '${product.sku}', ${product.price})" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Buy via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function buyViaWhatsApp(productName, sku, price) {
+            const phoneNumber = "919999999999";
+            const pageUrl = window.location.href;
+            const message = `Hi, I'm interested in:\n\nProduct: ${productName}\nSKU: ${sku}\nPrice: ₹${price.toLocaleString('en-IN')}\nLink: ${pageUrl}`;
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Load featured products on page load
+        displayFeaturedProducts();
+    </script>
+</body>
+</html>
